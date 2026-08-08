@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>E-Bill Calculator</title>
 
-    <link rel="shortcut icon" href="fevicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="icon1.ico" type="image/x-icon">
 
     <link rel="stylesheet" href="css/style.css" />
     
@@ -69,13 +69,13 @@
         <div class="form-group dropdown-arrow">
           <label for="provider">Electricity Provider</label>
           <select id="provider" name="provider" required>
-            <option value="" disabled selected>Select Provider</option>
-            <option value="MSEDCL">MSEDCL</option>
+            <option value="" disabled>Select Provider</option>
+            <option value="MSEDCL" selected>MSEDCL</option>
           </select>
         </div>
         <div class="btn-group">
-          <button type="submit" class="btn calc" name="submit">Calculate</button>
           <button type="reset" class="btn reset">Reset</button>
+          <button type="submit" class="btn calc" name="submit">Calculate</button>
         </div>
       </form>
     </div>
